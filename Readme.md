@@ -72,7 +72,7 @@ tlacitko / sekvence tlacitek   ---  operace
 
 ## Mod NORMALNI
 
-zadanim cisla a potvrzenim # --- zmeni aktualni frekvence. Zadavane cislo postupne prepisuje aktualni hodnotu frekvece od zadu.
+zadanim cisla a potvrzenim `#` --- zmeni aktualni frekvence. Zadavane cislo postupne prepisuje aktualni hodnotu frekvece od zadu.
 
 pr.:
 
@@ -169,7 +169,7 @@ zmacknuti libovolne klavesy. (POZOR zmackla klavesa provede svou normalni akci. 
 ## Mod REVERS
 
 * Aktualni frekvence je skokove zmenena o nastaveny odskok (viz konfigurace).
-* Opusteni modu reverse, se provede zmacknutim jakekoli klavesy kromne C. POZOR zmackla klavesa provede svou normalni akci. Dopokuceni pro opusteni modu reverse pouzij klavesu # (enter).
+* Opusteni modu reverse, se provede zmacknutim jakekoli klavesy kromne C. POZOR zmackla klavesa provede svou normalni akci. Dopokuceni pro opusteni modu reverse pouzij klavesu `#` (enter).
 * Po opusteni modu reverse se aktualni frekvence nsatavi zpet na frekvence pred zapnutim reverse.
 
 
